@@ -2,7 +2,7 @@
   "cliente": "Sagrado Arco Real",
   "chave": "arcoreal",
   "arroba": "@arcorealoficial",
-  "atualizado": "2026-12-02 09:24",
+  "atualizado": "2026-12-02 12:33",
   "publicados": 51,
   "fila": 5,
   "adiante": 4,
@@ -20,7 +20,7 @@
   "problemas": [
     {
       "post": "n11#perdeu",
-      "vezes": 3,
+      "vezes": 4,
       "erro": "janela fechada"
     }
   ],
