@@ -2,7 +2,7 @@
   "cliente": "Sagrado Arco Real",
   "chave": "arcoreal",
   "arroba": "@arcorealoficial",
-  "atualizado": "2026-12-03 05:56",
+  "atualizado": "2026-12-03 10:52",
   "publicados": 51,
   "fila": 5,
   "adiante": 4,
@@ -20,14 +20,14 @@
   "problemas": [
     {
       "post": "n11#perdeu",
-      "vezes": 5,
+      "vezes": 6,
       "erro": "janela fechada"
     }
   ],
   "meta": {
     "ok": true,
     "username": "arcorealoficial",
-    "seguidores": 4697,
+    "seguidores": 4696,
     "posts_no_ar": 101
   }
 }
