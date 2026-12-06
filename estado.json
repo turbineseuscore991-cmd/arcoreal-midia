@@ -2,11 +2,11 @@
   "cliente": "Sagrado Arco Real",
   "chave": "arcoreal",
   "arroba": "@arcorealoficial",
-  "atualizado": "2026-12-05 21:53",
+  "atualizado": "2026-12-06 13:19",
   "publicados": 53,
   "fila": 13,
   "adiante": 13,
-  "aprovados": 12,
+  "aprovados": 13,
   "proximo": {
     "id": "n33",
     "quando": "2026-12-07 17:00",
@@ -25,7 +25,7 @@
   "meta": {
     "ok": true,
     "username": "arcorealoficial",
-    "seguidores": 4694,
+    "seguidores": 4696,
     "posts_no_ar": 105
   }
 }
