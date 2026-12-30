@@ -2,14 +2,14 @@
   "cliente": "Sagrado Arco Real",
   "chave": "arcoreal",
   "arroba": "@arcorealoficial",
-  "atualizado": "2026-12-30 15:44",
-  "publicados": 65,
-  "fila": 2,
-  "adiante": 2,
-  "aprovados": 2,
+  "atualizado": "2026-12-30 16:42",
+  "publicados": 66,
+  "fila": 1,
+  "adiante": 1,
+  "aprovados": 1,
   "proximo": {
-    "id": "n15",
-    "quando": "2026-12-30 17:00",
+    "id": "n11",
+    "quando": "2027-01-02 11:00",
     "tipo": "card",
     "aprovado": true,
     "futuro": true
@@ -20,6 +20,6 @@
     "ok": true,
     "username": "arcorealoficial",
     "seguidores": 4778,
-    "posts_no_ar": 124
+    "posts_no_ar": 125
   }
 }
